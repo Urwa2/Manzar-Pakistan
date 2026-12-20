@@ -1,1 +1,466 @@
+/* 1. Basic page settings */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+    color: #20332b;
+    background-color: #fbf8f1;
+}
+
+img {
+    max-width: 100%;
+}
+
+a {
+    color: #98601f;
+}
+
+.container {
+    width: 90%;
+    max-width: 1160px;
+    margin: 0 auto;
+}
+
+/* 2. Header and navigation bar */
+.site-header {
+    position: sticky;
+    top: 0;
+    z-index: 10;
+    color: white;
+    background-color: #083b2c;
+}
+
+.header-inner {
+    min-height: 76px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+}
+
+.logo {
+    color: white;
+    font-family: Georgia, serif;
+    font-size: 26px;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.logo::before {
+    content: "* ";
+    color: #d49a45;
+}
+
+nav {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 5px;
+}
+
+nav a {
+    padding: 9px 11px;
+    color: white;
+    font-size: 13px;
+    text-decoration: none;
+    border-radius: 20px;
+}
+
+nav a:hover,
+nav a.active {
+    color: #083b2c;
+    background-color: #f4e5c9;
+}
+
+/* 3. Main banner sections */
+.hero,
+.page-banner {
+    display: flex;
+    align-items: center;
+    gap: 40px;
+    padding: 65px 0;
+}
+
+.hero-text,
+.page-banner > div {
+    flex: 1;
+}
+
+.small-title {
+    margin-bottom: 10px;
+    color: #a76c24;
+    font-size: 12px;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+.hero h1,
+.page-banner h1 {
+    margin: 10px 0 18px;
+    color: #083b2c;
+    font-family: Georgia, serif;
+    font-size: 48px;
+    line-height: 1.2;
+}
+
+.page-banner h1 {
+    font-size: 42px;
+}
+
+.hero p,
+.page-banner p {
+    color: #65756d;
+}
+
+.hero img,
+.page-banner img {
+    width: 48%;
+    height: 350px;
+    object-fit: cover;
+    border-radius: 20px;
+}
+
+/* 4. Buttons */
+.button {
+    display: inline-block;
+    margin: 12px 8px 0 0;
+    padding: 12px 20px;
+    color: #20332b;
+    background-color: #d49a45;
+    border: 1px solid #d49a45;
+    border-radius: 25px;
+    font-size: 14px;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.button:hover {
+    background-color: #f4e5c9;
+}
+
+.button-light {
+    color: #0d513b;
+    background-color: transparent;
+    border-color: #b7c8bc;
+}
+
+.button-light:hover {
+    color: white;
+    background-color: #0d513b;
+}
+
+/* 5. Sections and headings */
+.section {
+    padding-top: 28px;
+    padding-bottom: 60px;
+}
+
+h2 {
+    color: #083b2c;
+    font-family: Georgia, serif;
+    font-size: 34px;
+}
+
+h3 {
+    color: #0d513b;
+}
+
+.intro {
+    color: #65756d;
+}
+
+/* 6. Cards and card images */
+.card-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 22px;
+    margin-top: 28px;
+}
+
+.card {
+    overflow: hidden;
+    background-color: white;
+    border: 1px solid #e4e9e2;
+    border-radius: 18px;
+}
+
+.card img {
+    display: block;
+    width: 100%;
+    height: 218px;
+    object-fit: cover;
+}
+
+.card-content {
+    padding: 20px;
+}
+
+.card-content h3 {
+    margin-top: 0;
+}
+
+.card-content p {
+    color: #65756d;
+    font-size: 14px;
+}
+
+.card-content a,
+.notice a {
+    color: #98601f;
+    font-weight: bold;
+}
+
+/* 7. Two-column content and large images */
+.two-column {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+    margin: 28px 0 42px;
+}
+
+.two-column > div,
+.two-column > img {
+    flex: 1;
+    min-width: 0;
+}
+
+.feature-image {
+    width: 50%;
+    height: 330px;
+    object-fit: cover;
+    border-radius: 20px;
+}
+
+/* 8. Tables */
+.table-wrap {
+    overflow-x: auto;
+    margin-top: 18px;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background-color: white;
+}
+
+th,
+td {
+    padding: 13px 15px;
+    border: 1px solid #e4e9e2;
+    text-align: left;
+}
+
+th {
+    color: white;
+    background-color: #0d513b;
+}
+
+tr:nth-child(even) {
+    background-color: #f1f6f1;
+}
+
+/* 9. Notice and checklist boxes */
+.notice {
+    margin-top: 36px;
+    padding: 24px;
+    background-color: #fff8eb;
+    border: 1px solid #ead5b4;
+    border-left: 5px solid #d49a45;
+    border-radius: 15px;
+}
+
+.notice h3 {
+    margin-top: 0;
+}
+
+.checklist {
+    align-items: stretch;
+}
+
+.checklist > div {
+    flex: 1;
+    padding: 20px;
+    background-color: white;
+    border: 1px solid #e4e9e2;
+    border-radius: 15px;
+}
+
+/* 10. Official website links */
+.official-resources {
+    padding-top: 38px;
+    padding-bottom: 58px;
+    border-top: 1px solid #e4e9e2;
+}
+
+.resources-heading {
+    max-width: 760px;
+}
+
+.resource-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 15px;
+    margin-top: 24px;
+}
+
+.resource-card {
+    display: flex;
+    flex-direction: column;
+    gap: 9px;
+    min-height: 205px;
+    padding: 20px;
+    color: #20332b;
+    background-color: white;
+    border: 1px solid #e4e9e2;
+    border-radius: 15px;
+    text-decoration: none;
+}
+
+.resource-card:hover {
+    background-color: #e8f1eb;
+}
+
+.resource-kicker {
+    color: #a76c24;
+    font-size: 10px;
+    font-weight: bold;
+    letter-spacing: 1px;
+}
+
+.resource-card strong {
+    color: #083b2c;
+    font-family: Georgia, serif;
+    font-size: 18px;
+}
+
+.resource-card > span:not(.resource-kicker):not(.resource-link) {
+    color: #65756d;
+    font-size: 13px;
+}
+
+.resource-link {
+    margin-top: auto;
+    color: #98601f;
+    font-size: 13px;
+    font-weight: bold;
+}
+
+.resource-note {
+    color: #65756d;
+    font-size: 12px;
+}
+
+/* 11. Footer */
+.site-footer {
+    margin-top: 10px;
+    padding: 40px 0 30px;
+    color: white;
+    background-color: #083b2c;
+}
+
+.site-footer h3 {
+    color: white;
+    font-family: Georgia, serif;
+    font-size: 25px;
+}
+
+.site-footer p {
+    max-width: 650px;
+}
+
+.footer-links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 18px;
+    margin: 22px 0;
+}
+
+.footer-links a {
+    color: #f4e5c9;
+    font-size: 13px;
+    text-decoration: none;
+}
+
+.footer-links a:hover {
+    color: white;
+    text-decoration: underline;
+}
+
+.small {
+    font-size: 12px;
+    opacity: 0.75;
+}
+
+/* 12. Tablet screen settings */
+@media (max-width: 980px) {
+    .header-inner {
+        flex-direction: column;
+        align-items: flex-start;
+        padding: 14px 0;
+    }
+
+    .resource-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+/* 13. Mobile screen settings */
+@media (max-width: 760px) {
+    .hero,
+    .page-banner,
+    .two-column {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .hero img,
+    .page-banner img,
+    .feature-image {
+        width: 100%;
+        height: 270px;
+    }
+
+    .hero h1 {
+        font-size: 38px;
+    }
+
+    .page-banner h1 {
+        font-size: 34px;
+    }
+
+    .card-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+/* 14. Small mobile screen settings */
+@media (max-width: 520px) {
+    .container {
+        width: 92%;
+    }
+
+    nav a {
+        padding: 7px 9px;
+        font-size: 12px;
+    }
+
+    .card-grid,
+    .resource-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .hero img,
+    .page-banner img,
+    .feature-image {
+        height: 225px;
+    }
+
+    .notice {
+        padding: 19px;
+    }
+}
 
